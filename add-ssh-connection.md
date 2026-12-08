@@ -11,7 +11,10 @@ Start-Service ssh-agent
 
 Get-Service ssh-agent
 
-ssh-add "C:\Users\Administrator\.ssh\id_ed25519"
+#ssh-add "C:\Users\Administrator\.ssh\id_ed25519"
+
+ssh-add "C:\Users\Test Environment\.ssh\id_ed25519"
+
 
 ssh-add -l
 
@@ -34,3 +37,4 @@ Host github.com
 
 ## remove ssh
 
+ssh-add -D # delete all key
